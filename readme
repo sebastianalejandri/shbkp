@@ -23,11 +23,15 @@ Como Usar o Script
     Edite os caminhos: Abra o arquivo backup.sh em um editor de texto e altere os valores das variáveis PASTA_ORIGEM e PASTA_DESTINO_BASE para as pastas que você deseja usar.
 
     Torne o arquivo executável: No terminal, navegue até a pasta onde salvou o script e digite o seguinte comando para dar permissão de execução:
-    Bash
 
-chmod +x backup.sh
-
-Execute o script: Agora você pode executar o script diretamente do terminal:
 Bash
+-----------------------
+chmod +x backup.sh
+-----------------------
 
+    Execute o script: Agora você pode executar o script diretamente do terminal:
+
+Bash
+-----------------------
 ./backup.sh
+-----------------------
